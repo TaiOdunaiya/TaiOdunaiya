@@ -9,7 +9,7 @@ Building software, infrastructure, and experiments in the digital world.
 
 ## 🙋🏿‍♂️ About Me
 
-I'm a A hands-on Software Developer who is eager to collaborate with customers to find optimal solutions. Self-motivator gifted at finding reliable solutions. work across full-stack development, infrastructure, and security, constantly learning and building projects that expand my understanding of how systems work.
+I'm a hands-on software developer who enjoys collaborating with others to build effective solutions. I'm a self-motivated problem solver who focuses on creating reliable and scalable systems. My work spans full-stack development, infrastructure, and security, and I'm constantly learning through projects that deepen my understanding of how complex systems work.
 
 
 
