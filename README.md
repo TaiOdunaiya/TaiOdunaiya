@@ -9,9 +9,7 @@ Building software, infrastructure, and experiments in the digital world.
 
 ## 🙋🏿‍♂️ About Me
 
-I'm a developer based in **Texas** who enjoys building software, experimenting with infrastructure, and exploring new technologies.
-
-I work across **full-stack development, infrastructure, and security**, constantly learning and building projects that expand my understanding of how systems work.
+I'm a A hands-on Software Developer who is eager to collaborate with customers to find optimal solutions. Self-motivator gifted at finding reliable solutions. work across full-stack development, infrastructure, and security, constantly learning and building projects that expand my understanding of how systems work.
 
 
 
