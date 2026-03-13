@@ -1,5 +1,5 @@
 <h1 align="center"> 🔱Tai Odunaiya🔱</h1>
-<h3 align="center">Full-Stack Developer | Systems Builder | Homelab Enthusiast</h3>
+<h3 align="center">Full-Stack Developer </h3>
 
 <p align="center">
 Building software, infrastructure, and experiments in the digital world.
